@@ -1,0 +1,15 @@
+Hello Artem 
+git config -- local user.name "Artem Katerinyuk"
+gin config --local user.email "//////"
+
+git add. 
+git commit -m "first file" 
+git remote add origin
+https://github.com/AnakondaHemero/forC2212
+.git
+git push -u origin main 
+-----------------------------------
+(додали новий файл) 
+git add.
+git commit -m "new file" 
+git push -u origin main 
